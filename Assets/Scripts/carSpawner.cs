@@ -15,7 +15,7 @@ public class carSpawner : MonoBehaviour
         while (car_spawn == true) 
         {
             Instantiate(random_car_npc, transform.position, Quaternion.identity);
-            yield return new WaitForSeconds(Random.Range(1.4f,2f));
+            yield return new WaitForSeconds(Random.Range(1.4f, 2f));
         }
         
     }

@@ -13,10 +13,7 @@ public class wayScript : MonoBehaviour
             scoreManager.score += 10;
             spawn = true;  
         }
-        if(temas.gameObject.tag == "control")
-        {
-            Destroy(gameObject);
-        }
+ 
     }
     
 }
