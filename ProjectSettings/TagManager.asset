@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - mainCar
+  - control
+  - way
+  - npcCar
+  - sollama
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 720881253
+    locked: 0
+  - name: way
+    uniqueID: 3645264399
+    locked: 0
+  - name: mainCar
+    uniqueID: 1708882959
+    locked: 0
+  - name: vinyet
+    uniqueID: 2738616127
+    locked: 0
+  - name: npcCar
+    uniqueID: 385417117
+    locked: 0
+  - name: canvas
+    uniqueID: 1135755483
+    locked: 0
+  m_RenderingLayers:
+  - Default
